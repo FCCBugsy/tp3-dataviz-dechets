@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #191919;
+  background: #ffffff;
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin: 0 0 6px;
+}
+
+.sous-titre {
+  margin: 0;
+  color: #5f5f5f;
+}
+
+label { font-weight: 600; }
+
+#annee-label { color: #1757ac; }
+
+#slider { accent-color: #1757ac; }
+
+/* Carte et légende côte à côte */
+.carte-conteneur {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+#carte {
+  flex: 1 1 480px;
+  max-width: 600px;
+}
+
+#carte svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.dept {
+  stroke: #ffffff;
+  stroke-width: 0.6;
+}
+
+.dept.actif {
+  stroke: #191919;
+  stroke-width: 1.5;
+}
+
+/* Légende */
+#legende { font-size: 0.85rem; }
+
+.legende-titre {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.legende-ligne {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 3px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.legende-case {
+  width: 22px;
+  height: 14px;
+  border-radius: 2px;
+}
+
+/* Info-bulle */
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0;
+  background: #ffffff;
+  border: 1px solid #dedede;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+footer {
+  margin-top: 16px;
+  font-size: 0.78rem;
+  color: #5f5f5f;
+}
+
+footer a { color: inherit; }
+
+.erreur { color: #a12a2a; }

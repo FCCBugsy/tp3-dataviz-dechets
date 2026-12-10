@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TP3 · Déchets en déchèterie par département (2009–2021)</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+</head>
+<body>
+  <main class="page">
+    <h1>Tonnage de DEEE collecté en déchèterie par département</h1>
+    <p class="sous-titre">
+      DEEE : déchets d'équipements électriques et électroniques.
+      France métropolitaine, 2009–2021.
+    </p>
+
+    <!-- 8. Curseur temporel -->
+    <div style="margin: 1.5rem 0;">
+      <label for="slider">Année : <span id="annee-label">2009</span></label><br>
+      <input id="slider" type="range" value="0" min="0" max="6" step="1" style="width: 280px;">
+    </div>
+
+    <div class="carte-conteneur">
+      <div id="carte"></div>
+      <div id="legende"></div>
+    </div>
+
+    <footer>
+      Données :
+      <a href="https://www.data.gouv.fr/fr/datasets/sinoe-r-tonnage-decheteries-par-type-de-dechet-et-departement/">ADEME – SINOE®</a>.
+      Fond de carte :
+      <a href="https://github.com/gregoiredavid/france-geojson">france-geojson</a>.
+    </footer>
+  </main>
+
+  <div id="tooltip" class="tooltip"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
