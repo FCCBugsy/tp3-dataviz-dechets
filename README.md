@@ -1,8 +1,9 @@
 # TP3 · Données spatiales avec D3.js
 
-Carte choroplèthe interactive des tonnages de DEEE (déchets d'équipements
-électriques et électroniques) collectés en déchèterie par département
-(France métropolitaine, 2009–2021).
+YEFFE Hervé (p2202101)
+ZHAO Mucong (p2208995)
+
+Carte choroplèthe interactive des tonnages de DEEE (déchets d'équipements électriques et électroniques) collectés en déchèterie par département(France métropolitaine, 2009–2021).
 
 - **Page en ligne (GitHub Pages)** : https://fccbugsy.github.io/tp3-dataviz-dechets/
 - **CodePen** : https://codepen.io/FCCBugsy/pen/KwmYMpL
